@@ -6,13 +6,14 @@ on:
     - cron: '10 3 * * *'
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   update-wakatime-gist:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - uses: actions/checkout@v4
       - uses: abordage/wakatime-box@v5.0.0
         with:
           GH_TOKEN: ${{ secrets.GH_TOKEN }}
@@ -21,3 +22,12 @@ jobs:
           DATE_RANGE: 'last_7_days'
           CARD: 'stats'
           PRINT_SUMMARY: 'true'
+
+      - name: Update charts
+        run: |
+          python3 chart.py
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add history.json ai-trend.svg languages.svg
+          git commit -m "update charts" || exit 0
+          git push

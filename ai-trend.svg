@@ -1,0 +1,7 @@
+<svg width="720" height="260" viewBox="0 0 720 260" xmlns="http://www.w3.org/2000/svg">
+<rect width="720" height="260" rx="16" fill="#0B1026"/>
+<text x="46" y="36" fill="#F5C542" font-size="19" font-weight="700" font-family="Segoe UI,Arial">AI Tokens · Last 7 Days (rolling)</text>
+<text x="674" y="36" fill="#D6DEEB" font-size="17" font-weight="700" text-anchor="end" font-family="Segoe UI,Arial">469.3K</text>
+<polygon points="46,220 360,72 360,220" fill="#F5C542" fill-opacity="0.16"/>
+<polyline points="360,72" fill="none" stroke="#F5C542" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="360" cy="72" r="4" fill="#F5C542"/><text x="360" y="244" fill="#8B93A7" font-size="12" text-anchor="middle">12-27</text></svg>
